@@ -1,0 +1,341 @@
+export const ES_MESSAGES: Record<string, string> = {
+  // Menus
+  "About {name}": "Acerca de {name}",
+  "Check for Updates…": "Buscar actualizaciones…",
+  "Computer Access…": "Acceso a la computadora…",
+  "Revoke Local Computer Access": "Revocar el acceso a la computadora local",
+  "Hide {name}": "Ocultar {name}",
+  "Hide Others": "Ocultar otros",
+  "Show All": "Mostrar todo",
+  "Quick Ask": "Pregunta rápida",
+  "Open NESTRA": "Abrir NESTRA",
+  "Recent Bots": "Bots recientes",
+  "{name}, unread": "{name}, sin leer",
+  "1 unread chat": "1 chat sin leer",
+  "{count} unread chats": "{count} chats sin leer",
+  "Quit {name}": "Salir de {name}",
+  "Quit and Stop Bots": "Salir y detener bots",
+  File: "Archivo",
+  Exit: "Salir",
+  Quit: "Salir",
+  Edit: "Edición",
+  Undo: "Deshacer",
+  Redo: "Rehacer",
+  Cut: "Cortar",
+  Copy: "Copiar",
+  "Copy Link Address": "Copiar dirección del enlace",
+  Paste: "Pegar",
+  "Paste and Match Style": "Pegar y adaptar estilo",
+  Delete: "Eliminar",
+  "Select All": "Seleccionar todo",
+  Speech: "Voz",
+  "Start Speaking": "Iniciar locución",
+  "Stop Speaking": "Detener locución",
+  View: "Visualización",
+  "Actual Size": "Tamaño real",
+  "Zoom In": "Ampliar",
+  "Zoom Out": "Reducir",
+  "Toggle Full Screen": "Pantalla completa",
+  Window: "Ventana",
+  Minimize: "Minimizar",
+  Zoom: "Zoom",
+  Close: "Cerrar",
+  "Close Window": "Cerrar ventana",
+  "Bring All to Front": "Traer todo al frente",
+  // Updates
+  "Checking for Updates…": "Buscando actualizaciones…",
+  "Downloading Update…": "Descargando actualización…",
+  "Restart to Update…": "Reiniciar para actualizar…",
+  "Installing Update…": "Instalando actualización…",
+  "Downloading NESTRA {version}…": "Descargando NESTRA {version}…",
+  "NESTRA {version} is ready to install.": "NESTRA {version} está listo para instalarse.",
+  Restart: "Reiniciar",
+  Later: "Más tarde",
+  "Could not install the update.": "No se pudo instalar la actualización.",
+  "Could not check for updates.": "No se pudieron buscar actualizaciones.",
+  "NESTRA is up to date.": "NESTRA está actualizado.",
+  "Version {version}": "Versión {version}",
+  "Automatic updates are turned off for this install.":
+    "Las actualizaciones automáticas están desactivadas en esta instalación.",
+  "Automatic updates only run in an installed build.":
+    "Las actualizaciones automáticas solo funcionan en una versión instalada.",
+  "No desktop releases are published for this build yet.":
+    "Todavía no hay versiones de escritorio publicadas para esta compilación.",
+  "Move NESTRA to Applications to install updates.":
+    "Mueve NESTRA a Aplicaciones para instalar actualizaciones.",
+  "Free up disk space to install updates.":
+    "Libera espacio en el disco para instalar actualizaciones.",
+  "This update could not be verified. Reinstall NESTRA from a trusted download.":
+    "No se pudo verificar esta actualización. Vuelve a instalar NESTRA desde una descarga de confianza.",
+  "The update could not be completed. Try again later.":
+    "No se pudo completar la actualización. Inténtalo de nuevo más tarde.",
+  "Could not reach the update server.": "No se pudo conectar con el servidor de actualizaciones.",
+  // Computer access
+  "your voice provider": "tu proveedor de voz",
+  "Allow {provider} to control apps when you start Live?":
+    "¿Permitir que {provider} controle aplicaciones al iniciar el control en vivo?",
+  "{provider} receives your commands as text and can read and control apps, including seeing images of their windows. Audio stays on this Mac unless you turn off local transcription. You can forget this approval in Live control settings.":
+    "{provider} recibe tus comandos como texto y puede leer el contenido de las aplicaciones, controlarlas y ver imágenes de sus ventanas. El audio se queda en esta Mac a menos que desactives la transcripción local. Puedes revocar este permiso en la configuración de Control en vivo.",
+  "{provider} receives your audio and can read and control apps you ask Live to open, including seeing images of their windows. You can forget this approval in Live control settings.":
+    "{provider} recibe tu audio y puede leer el contenido de las aplicaciones que le pidas al control en vivo que abra, controlarlas y ver imágenes de sus ventanas. Puedes revocar este permiso en la configuración de Control en vivo.",
+  "Live starts with {app} and can switch apps. {provider} receives your audio, window text and images of app windows. This applies to future Live sessions on this device. You can forget this approval in Live control settings.":
+    "El control en vivo empieza en {app} y puede cambiar de aplicación. {provider} recibe tu audio, el texto de las ventanas e imágenes de las ventanas de las aplicaciones. Esto también se aplica a las futuras sesiones de control en vivo en este dispositivo. Puedes revocar este permiso en la configuración de Control en vivo.",
+  "Allow hands-free Live on this device":
+    "Permitir el control en vivo sin manos en este dispositivo",
+  "Hands-free Live can switch apps, click and fill empty fields without asking. Nearby voices or misleading screens could trigger actions.":
+    "En modo manos libres, el control en vivo puede cambiar de aplicación, hacer clic y rellenar campos vacíos sin pedir permiso. Las voces cercanas o el contenido engañoso en pantalla podrían activar acciones.",
+  "Allow and start Live": "Permitir e iniciar el control en vivo",
+  "Let your voice provider read and control {app} while you talk?":
+    "¿Permitir que tu proveedor de voz lea el contenido de {app} y controle la aplicación mientras hablas?",
+  "It will receive your audio and window text, and may see images of the whole app window.":
+    "Recibirá tu audio y el texto de la ventana y podrá ver imágenes de toda la ventana de la aplicación.",
+  "Allow your voice provider to read and control apps you switch to during this session, starting with {app}?":
+    "¿Permitir que tu proveedor de voz lea y controle las aplicaciones a las que cambies en esta sesión, empezando por {app}?",
+  "Live control": "Control en vivo",
+  "Click the app you want to control by voice.":
+    "Haz clic en la aplicación que quieras controlar con la voz.",
+  "Start live control": "Iniciar control en vivo",
+  "Allow local computer access?": "¿Permitir el acceso a la computadora local?",
+  "Allow bots to use this computer?": "¿Permitir que los bots usen esta computadora?",
+  "Let a bot browse through this computer?":
+    "¿Permitir que un bot navegue por internet a través de esta computadora?",
+  "Approved sites": "Sitios aprobados",
+  Cancel: "Cancelar",
+  Allow: "Permitir",
+  "Bots on {host} can run commands, read and change files, and launch apps with your account’s permissions. You can revoke access in Settings.":
+    "Los bots de {host} pueden ejecutar comandos, leer y cambiar archivos y abrir apps con los permisos de tu cuenta. Puedes revocar el acceso en Configuración.",
+  "Bots on this local instance can run commands, read and change files, and launch apps with your account’s permissions. You can turn it off in Settings.":
+    "Los bots de esta instancia local pueden ejecutar comandos, leer y cambiar archivos y abrir apps con los permisos de tu cuenta. Puedes desactivarlo en Configuración.",
+  "Local computer access requires an app-managed local instance.":
+    "El acceso a la computadora local requiere una instancia local administrada por la app.",
+  "Local server is unavailable": "El servidor local no está disponible",
+  // Browser sign-in
+  "A sign-in attempt is already active. Cancel it and retry.":
+    "Ya hay un inicio de sesión en curso. Cancélalo y vuelve a intentarlo.",
+  "Could not open browser sign-in. Close other sign-in attempts and retry.":
+    "No se pudo abrir el inicio de sesión en el navegador. Cierra los otros intentos de inicio de sesión y vuelve a intentarlo.",
+  "Sign-in callback rejected. Return to NESTRA to retry.":
+    "Se rechazó la respuesta del inicio de sesión. Vuelve a NESTRA para intentarlo de nuevo.",
+  "You can close this tab and return to NESTRA.": "Puedes cerrar esta pestaña y volver a NESTRA.",
+  // Setup window
+  "Set up NESTRA": "Configurar NESTRA",
+  "Quit NESTRA": "Salir de NESTRA",
+  "Welcome to NESTRA": "Te damos la bienvenida a NESTRA",
+  "Technical details": "Detalles técnicos",
+  "Setup progress": "Progreso de la configuración",
+  Continue: "Continuar",
+  Retry: "Reintentar",
+  "Getting ready…": "Preparando…",
+  "Starting NESTRA…": "Iniciando NESTRA…",
+  "Almost ready…": "Casi listo…",
+  "NESTRA is ready.": "NESTRA está listo.",
+  "{size} downloaded": "{size} descargados",
+  "{done} of {total}": "{done} de {total}",
+  "Connecting…": "Conectando…",
+  "Could not follow the local stack. Try again.":
+    "No se pudo seguir el stack local. Inténtalo de nuevo.",
+  "Could not start the local stack. Try again.":
+    "No se pudo iniciar el stack local. Inténtalo de nuevo.",
+  "Setup bridge unavailable.": "El puente de configuración no está disponible.",
+  "Setup could not start. Quit NESTRA and try again.":
+    "No se pudo iniciar la configuración. Sal de NESTRA e inténtalo de nuevo.",
+  // Connecting to a server
+  "Enter a valid http:// or https:// address.":
+    "Introduce una dirección http:// o https:// válida.",
+  "That address redirects elsewhere. Enter the final NESTRA server address.":
+    "Esa dirección redirige a otro lugar. Introduce la dirección final del servidor de NESTRA.",
+  "That address did not respond like a NESTRA server.":
+    "Esa dirección no respondió como un servidor de NESTRA.",
+  "The server answered with HTTP {status}.": "El servidor respondió con HTTP {status}.",
+  "Timed out reaching that address.": "Se agotó el tiempo al intentar acceder a esa dirección.",
+  "Nothing is listening at that address yet.": "Todavía no hay nada escuchando en esa dirección.",
+  "That host could not be found.": "No se encontró ese host.",
+  "The server's HTTPS certificate was rejected.": "Se rechazó el certificado HTTPS del servidor.",
+  "Could not reach that address.": "No se pudo acceder a esa dirección.",
+  "A connection attempt is already running.": "Ya hay un intento de conexión en curso.",
+  "Could not open that server. {detail}": "No se pudo abrir ese servidor. {detail}",
+  "The server page did not become ready.": "La página del servidor no llegó a estar lista.",
+  "Page failed to load.": "No se pudo cargar la página.",
+  "Renderer stopped ({reason}).": "El renderizador se detuvo ({reason}).",
+  "Renderer stopped after load.": "El renderizador se detuvo después de cargar.",
+  "Could not open that server. Renderer stopped.":
+    "No se pudo abrir ese servidor. El renderizador se detuvo.",
+  "Could not open that server. Renderer stopped. The previous instance was restored for the next launch.":
+    "No se pudo abrir ese servidor. El renderizador se detuvo. Se restauró la instancia anterior para el próximo inicio.",
+  "Could not save setup. The previous instance was restored.":
+    "No se pudo guardar la configuración. Se restauró la instancia anterior.",
+  "Connected, but could not save setup for the next launch. Try Continue again.":
+    "Se conectó, pero no se pudo guardar la configuración para el próximo inicio. Vuelve a pulsar Continuar.",
+  "The app-managed NESTRA services are not ready. Retry setup.":
+    "Los servicios de NESTRA que administra la app no están listos. Vuelve a intentar la configuración.",
+  // Docker
+  "Docker is installed, but Docker Compose is missing. Install Docker Desktop or the docker-compose-plugin.":
+    "Docker está instalado, pero falta Docker Compose. Instala Docker Desktop o docker-compose-plugin.",
+  "Could not check Docker Compose. Check the output below, then retry.":
+    "No se pudo comprobar Docker Compose. Revisa la salida de abajo y vuelve a intentarlo.",
+  "This user cannot access Docker. Add it to the docker group (sudo usermod -aG docker $USER), then sign out and back in.":
+    "Este usuario no puede acceder a Docker. Agrégalo al grupo docker (sudo usermod -aG docker $USER) y luego cierra sesión y vuelve a iniciarla.",
+  "The start was interrupted. Retry to continue.":
+    "Se interrumpió el inicio. Vuelve a intentarlo para continuar.",
+  "Could not bind a local port after retrying. Retry to choose another port.":
+    "No se pudo usar un puerto local tras varios intentos. Vuelve a intentarlo para elegir otro puerto.",
+  "Docker has no free network address pools. Remove unused Docker networks or expand Docker’s address pools, then retry.":
+    "Docker no tiene grupos de direcciones de red libres. Elimina las redes de Docker que no uses o amplía sus grupos de direcciones y vuelve a intentarlo.",
+  "Could not reach the image registry. Check the internet connection, then retry.":
+    "No se pudo acceder al registro de imágenes. Revisa la conexión a internet y vuelve a intentarlo.",
+  "Docker stopped answering. Start Docker, then retry.":
+    "Docker dejó de responder. Inicia Docker y vuelve a intentarlo.",
+  "Docker Compose is missing. Install Docker Desktop or the docker-compose-plugin, then retry.":
+    "Falta Docker Compose. Instala Docker Desktop o docker-compose-plugin y vuelve a intentarlo.",
+  "NESTRA services did not start. Check the output below, then retry.":
+    "Los servicios de NESTRA no se iniciaron. Revisa la salida de abajo y vuelve a intentarlo.",
+  "The stack started but the web app did not answer. Retry, and check the output below.":
+    "El stack se inició, pero la app web no respondió. Vuelve a intentarlo y revisa la salida de abajo.",
+  "Check that the desktop stack’s .env file is readable and no larger than 4 MiB, then retry.":
+    "Comprueba que se pueda leer el archivo .env del stack local de la aplicación de escritorio y que no supere los 4 MiB. Luego vuelve a intentarlo.",
+  "Could not prepare the local stack. Retry.":
+    "No se pudo preparar el stack local. Vuelve a intentarlo.",
+  "Could not stop the local stack. Check that Docker is running, then try again.":
+    "No se pudo detener el stack local. Comprueba que Docker esté en funcionamiento e inténtalo de nuevo.",
+  "Settings…": "Configuración…",
+  "New…": "Nuevo…",
+  Go: "Ir",
+  Back: "Atrás",
+  Forward: "Adelante",
+  "Next Bot": "Bot siguiente",
+  "Previous Bot": "Bot anterior",
+  "Command Menu…": "Menú de comandos…",
+  "Toggle Sidebar": "Mostrar u ocultar la barra lateral",
+  "Find…": "Buscar…",
+  "Search Bots…": "Buscar bots…",
+  "The window closed before the app loaded.": "La ventana se cerró antes de que cargara la app.",
+  "New Group Chat": "Nuevo chat grupal",
+  "Connect Apps…": "Conectar apps…",
+  "Chat Details": "Detalles del chat",
+  Help: "Ayuda",
+  "Keyboard Shortcuts": "Atajos de teclado",
+  "Downloading NESTRA failed. Check the internet connection, then retry.":
+    "No se pudo descargar NESTRA. Revisa la conexión a internet y vuelve a intentarlo.",
+  "Could not move your data from Docker. Check the output below, then retry.":
+    "No se pudieron mover tus datos desde Docker. Revisa la salida de abajo y vuelve a intentarlo.",
+  "The computer runtime already running is too old. Update or quit it, then retry.":
+    "El entorno de ejecución de computadoras que ya está en marcha es demasiado antiguo. Actualízalo o ciérralo y vuelve a intentarlo.",
+  "Your NESTRA data is in a different computer runtime. Quit the one running, then retry.":
+    "Tus datos de NESTRA están en otro entorno de ejecución de computadoras. Cierra el que está en marcha y vuelve a intentarlo.",
+  "Run NESTRA without Docker?": "¿Usar NESTRA sin Docker?",
+  "Your bots and data move over. Docker is stopped, not removed.":
+    "Tus bots y datos se trasladan. Docker se detiene, no se elimina.",
+  Move: "Mover",
+  "Keep Docker": "Mantener Docker",
+  "NESTRA needs Docker Desktop to run on this computer.":
+    "NESTRA necesita Docker Desktop para ejecutarse en esta computadora.",
+  "NESTRA needs Docker to run on this computer.":
+    "NESTRA necesita Docker para ejecutarse en esta computadora.",
+  "Docker Desktop is a free app that runs NESTRA in the background. Install it and open it once.":
+    "Docker Desktop es una app gratuita que ejecuta NESTRA en segundo plano. Instálala y ábrela una vez.",
+  "Install Docker Engine and start it.": "Instala Docker Engine e inícialo.",
+  "Download Docker Desktop": "Descargar Docker Desktop",
+  "Install Docker": "Instalar Docker",
+  "Docker is installed but not running. Open it to continue.":
+    "Docker está instalado pero no se está ejecutando. Ábrelo para continuar.",
+  "Starting {app}…": "Iniciando {app}…",
+  "Docker is installed but not running. Start the Docker service to continue.":
+    "Docker está instalado pero no se está ejecutando. Inicia el servicio de Docker para continuar.",
+  "NESTRA stopped unexpectedly.": "NESTRA se detuvo de forma inesperada.",
+  Reload: "Recargar",
+  "Mac app control": "Control de apps del Mac",
+  "Set up Mac app control": "Configurar el control de apps del Mac",
+  "Commands already work. To use apps, allow Accessibility and Screen Recording for NESTRA in System Settings, then restart NESTRA.":
+    "Los comandos ya funcionan. Para usar apps, permite a NESTRA acceder a Accesibilidad y Grabación de pantalla en Ajustes del Sistema y reinicia NESTRA.",
+  "Open System Settings": "Abrir Ajustes del Sistema",
+  "Restart NESTRA": "Reiniciar NESTRA",
+  "Not Now": "Ahora no",
+  "Restart NESTRA to finish setup": "Reinicia NESTRA para finalizar la configuración",
+  // Page apps
+  "Keep on Top": "Mantener encima",
+  "Open in NESTRA": "Abrir en NESTRA",
+  "Uninstall…": "Desinstalar…",
+  "Uninstall {name}?": "¿Desinstalar {name}?",
+  Uninstall: "Desinstalar",
+  "Allow {name} to ask its bot?": "¿Permitir que {name} pregunte a su bot?",
+  "Allow {name} to show notifications?": "¿Permitir que {name} muestre notificaciones?",
+  "{name} was removed.": "{name} se eliminó.",
+  "Move to Trash": "Trasladar a la papelera",
+  "Share calendar names?": "¿Compartir nombres de calendarios?",
+  "Share reminder list names?": "¿Compartir nombres de listas de recordatorios?",
+  "Read calendar events?": "¿Leer eventos del calendario?",
+  "Add calendar event?": "¿Agregar evento al calendario?",
+  Add: "Agregar",
+  "All day": "Todo el día",
+  "Repeats every {interval} day(s)": "Se repite cada {interval} día(s)",
+  "Repeats every {interval} week(s)": "Se repite cada {interval} semana(s)",
+  "{count} occurrences": "{count} repeticiones",
+  "Read reminders?": "¿Leer recordatorios?",
+  "Add reminder?": "¿Agregar recordatorio?",
+  "Complete reminder?": "¿Completar recordatorio?",
+  Complete: "Completar",
+  "Search notes?": "¿Buscar en notas?",
+  "Read note?": "¿Leer nota?",
+  "Add note?": "¿Agregar nota?",
+  "Read your messages?": "¿Leer tus mensajes?",
+  "All conversations": "Todas las conversaciones",
+  "Send this message?": "¿Enviar este mensaje?",
+  Send: "Enviar",
+  "Search contacts?": "¿Buscar en los contactos?",
+  "Search Mail?": "¿Buscar en Mail?",
+  Inbox: "Bandeja de entrada",
+  Sent: "Enviados",
+  "Read email?": "¿Leer correo?",
+  "To: {addresses}": "Para: {addresses}",
+  "Cc: {addresses}": "Cc: {addresses}",
+  "Create email draft?": "¿Crear borrador de correo?",
+  Create: "Crear",
+  "Share your location?": "¿Compartir tu ubicación?",
+  Share: "Compartir",
+  "Can't read this part of the screen.": "No se puede leer esta parte de la pantalla.",
+  "Click something to ask about it, or drag to select an area.":
+    "Haz clic en algo para preguntar sobre ello o arrastra para seleccionar un área.",
+  "Drag the app into the list and turn it on.": "Arrastra la app a la lista y actívala.",
+  "Return to NESTRA": "Volver a NESTRA",
+  "Point and Ask works in other apps. Move NESTRA out of the way.":
+    "«Señalar y preguntar» funciona en otras aplicaciones. Mueve la ventana de NESTRA a un lado.",
+  "Can't tell which window is on top here.": "No se puede saber qué ventana está delante aquí.",
+  "Password fields can't be picked.": "Los campos de contraseña no se pueden seleccionar.",
+  "Picking isn't available on this desktop. Press Enter to ask without picking.":
+    "No se puede seleccionar en este escritorio. Pulsa Intro para preguntar sin seleccionar.",
+  "Point and Ask": "Señalar y preguntar",
+  "Region of {app}": "Región de {app}",
+  Screen: "Pantalla",
+  "Screen region": "Región de la pantalla",
+  "This looks like a password or key, so it can't be picked.":
+    "Parece una contraseña o clave, así que no se puede seleccionar.",
+  "This window is private, so it can't be picked.":
+    "Esta ventana es privada, así que no se puede seleccionar.",
+  "To pick a region, allow NESTRA in System Settings > Privacy & Security > Screen Recording.":
+    "Para seleccionar una región, permite NESTRA en Ajustes del Sistema > Privacidad y seguridad > Grabación de pantalla.",
+  "To pick, allow NESTRA in System Settings > Privacy & Security > Accessibility.":
+    "Para seleccionar, permite NESTRA en Ajustes del Sistema > Privacidad y seguridad > Accesibilidad.",
+  "Turn on accessibility support to pick.":
+    "Activa la compatibilidad con accesibilidad para seleccionar.",
+  "Reconnecting…": "Reconectando…",
+  "A required image for {tag} could not be found. Try again in a few minutes.":
+    "A required image for {tag} could not be found. Try again in a few minutes.",
+  "Building NESTRA on this computer (first run can take a while)…":
+    "Building NESTRA on this computer (first run can take a while)…",
+  "Building NESTRA on this computer failed. Check the output below, then retry.":
+    "Building NESTRA on this computer failed. Check the output below, then retry.",
+  "Can’t reach NESTRA on this computer": "Can’t reach NESTRA on this computer",
+  "Could not open NESTRA. The previous instance was left unchanged.":
+    "Could not open NESTRA. The previous instance was left unchanged.",
+  "Could not save the local setup.": "Could not save the local setup.",
+  "Could not save the local setup. Try again.": "Could not save the local setup. Try again.",
+  "Local setup": "Local setup",
+  "NESTRA only runs on this computer; the local stack address is not valid.":
+    "NESTRA only runs on this computer; the local stack address is not valid.",
+  "NESTRA runs only on this computer. Starting it now…":
+    "NESTRA runs only on this computer. Starting it now…",
+  "Start NESTRA": "Start NESTRA",
+  "This build cannot reach Docker on this computer, so NESTRA cannot start here.":
+    "This build cannot reach Docker on this computer, so NESTRA cannot start here.",
+  "Your bots. Your machine. No cloud. No login.": "Your bots. Your machine. No cloud. No login.",
+};

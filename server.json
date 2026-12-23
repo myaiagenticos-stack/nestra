@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.rakazo/rakazo",
+  "title": "Rakazo",
+  "description": "Send tasks to your Rakazo bots, read their replies, and answer follow-up questions.",
+  "repository": {
+    "url": "https://github.com/myaiagenticos-stack/nestra",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/myaiagenticos-stack/nestra/docs/mcp-server/",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "http://127.0.0.1:45173/api/mcp"
+    }
+  ]
+}
